@@ -889,26 +889,75 @@ body.on-dark .hint{ color:rgba(255,255,255,.6); }
   </div>
 </section>
 
-<!-- 30 -->
+  <!-- 30 -->
 <section class="slide" data-chapter="التنفيذ">
   <div class="blueprint"></div>
-  <div class="eyebrow reveal">Roadmap</div>
-  <h2 class="title-lg reveal">خارطة طريق التنفيذ</h2>
-  <ul class="steps reveal" style="max-width:640px;">
-    <li><div class="stepnum"></div><span>تحديد كل الوظائف داخل الشركة</span></li>
-    <li><div class="stepnum"></div><span>تحديد <b>KPI</b> لكل وظيفة على حدة</span></li>
-    <li><div class="stepnum"></div><span>بناء <b>Scorecard</b> لكل وظيفة</span></li>
-    <li><div class="stepnum"></div><span>تحديد <b>CATE Values</b> ووزنها</span></li>
-    <li><div class="stepnum"></div><span>تحديد طريقة الحساب النهائية</span></li>
-    <li><div class="stepnum"></div><span>تشكيل <b>Recognition Committee</b></span></li>
-    <li><div class="stepnum"></div><span>بناء <b>Dashboard</b> للمتابعة</span></li>
-    <li><div class="stepnum"></div><span>تجربة <b>Pilot</b> لمدة شهر واحد</span></li>
-    <li><div class="stepnum"></div><span>مراجعة الملاحظات والمشاكل</span></li>
-    <li><div class="stepnum"></div><span>الإطلاق الرسمي على الفروع الثلاثة</span></li>
-  </ul>
+  
+  <!-- حاوية جديدة لتوسيط المحتوى بالكامل في منتصف الشريحة -->
+  <div style="max-width: 950px; margin: 0 auto; width: 100%; display: flex; flex-direction: column; align-items: center;">
+    
+    <div class="eyebrow reveal" style="justify-content: center;">Roadmap</div>
+    <h2 class="title-lg reveal" style="text-align: center; margin-bottom: 2rem;">خارطة طريق التنفيذ</h2>
+    
+    <!-- تحويل القائمة لشبكة (Grid) من عمودين متساويين -->
+    <ul class="steps reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1rem; width: 100%;">
+      <li><div class="stepnum"></div><span>تحديد كل الوظائف داخل الشركة</span></li>
+      <li><div class="stepnum"></div><span>تحديد <b>KPI</b> لكل وظيفة على حدة</span></li>
+      <li><div class="stepnum"></div><span>بناء <b>Scorecard</b> لكل وظيفة</span></li>
+      <li><div class="stepnum"></div><span>تحديد <b>CATE Values</b> ووزنها</span></li>
+      <li><div class="stepnum"></div><span>تحديد طريقة الحساب النهائية</span></li>
+      <li><div class="stepnum"></div><span>تشكيل <b>Recognition Committee</b></span></li>
+      <li><div class="stepnum"></div><span>بناء <b>Dashboard</b> للمتابعة</span></li>
+      <li><div class="stepnum"></div><span>تجربة <b>Pilot</b> لمدة شهر واحد</span></li>
+      <li><div class="stepnum"></div><span>مراجعة الملاحظات والمشاكل</span></li>
+      <li><div class="stepnum"></div><span>الإطلاق الرسمي على الفروع الثلاثة</span></li>
+    </ul>
+    
+  </div>
 </section>
 
-<!-- 31 :: CLOSING -->
+
+<!-- 31 :: التوصية التقنية (Odoo) -->
+<section class="slide" data-chapter="التوصية التقنية">
+  <div class="blueprint"></div>
+  <div class="eyebrow reveal" style="justify-content: center;">التوصية التقنية</div>
+  <h2 class="title-lg reveal" style="text-align: center;">الحل الأسهل للتنفيذ: نظام Odoo</h2>
+  <p class="lede reveal" style="text-align: center; margin: 0 auto;">بدل ما نبني نظام منفصل لجمع وحساب البيانات من الصفر، لو الشركة شغالة بـ Odoo (CRM + ERP) فأغلب البيانات المطلوبة لتشغيل CATE موجودة فعلاً جوه النظام – وده بيوفر وقت وتكلفة وجهد كبير في التنفيذ.</p>
+  
+  <div class="grid grid-4 body-copy stagger" style="margin-top: 2rem;">
+    
+    <div class="card reveal-item" style="text-align: center;">
+      <div class="ic" style="margin: 0 auto 0.8rem;"><i class="fa-solid fa-database"></i></div>
+      <h4 style="justify-content: center;">بيانات جاهزة</h4>
+      <p>مبيعات، عروض أسعار، متابعة عملاء، ومخازن – كلها مسجلة أوتوماتيك في Odoo من غير إدخال يدوي إضافي.</p>
+    </div>
+    
+    <div class="card reveal-item" style="text-align: center;">
+      <div class="ic" style="margin: 0 auto 0.8rem;"><i class="fa-solid fa-gauge-high"></i></div>
+      <h4 style="justify-content: center;">Dashboard مباشر</h4>
+      <p>سكور الموظفين والفروع يتحدث Live بدل ما يتعمل يدوياً كل شهر على Excel.</p>
+    </div>
+    
+    <div class="card reveal-item" style="text-align: center;">
+      <div class="ic" style="margin: 0 auto 0.8rem;"><i class="fa-solid fa-plug"></i></div>
+      <h4 style="justify-content: center;">تكامل سهل</h4>
+      <p>عن طريق API الخاص بـ Odoo أو Odoo Studio، من غير الحاجة لبناء نظام مستقل جديد.</p>
+    </div>
+    
+    <div class="card reveal-item" style="text-align: center;">
+      <div class="ic" style="margin: 0 auto 0.8rem;"><i class="fa-solid fa-sack-dollar"></i></div>
+      <h4 style="justify-content: center;">تكلفة ووقت أقل</h4>
+      <p>استخدام نظام موجود فعلاً أرخص وأسرع من تطوير حل مخصص من الصفر.</p>
+    </div>
+    
+  </div>
+  
+  <div class="callout reveal" style="margin-top: 2rem; text-align: center; padding: 1rem 1.5rem;">
+    <p><i class="fa-solid fa-circle-check" style="margin-left: 0.4rem;"></i> <b>التوصية:</b> اعتماد Odoo كنظام موحّد للـ CRM والـ ERP هو الطريق الأسرع والأقل تكلفة لتفعيل CATE Excellence Dashboard بشكل آلي وموثوق.</p>
+  </div>
+</section>
+
+<!-- 32 :: CLOSING -->
 <section class="slide dark" data-chapter="الختام">
   <div class="blueprint"></div>
   <div class="corner-ring" style="width:460px;height:460px;top:-160px;right:-160px;"></div>
